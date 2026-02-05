@@ -1,0 +1,255 @@
+.app {
+  min-height: 100vh;
+  padding: 2rem;
+  background: linear-gradient(135deg, #0a0e14 0%, #131920 50%, #0d1117 100%);
+  color: #e6edf3;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #00ff64, #00d4aa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0;
+}
+
+.subtitle {
+  color: #8b949e;
+  font-size: 0.95rem;
+  margin-top: 0.5rem;
+}
+
+.main {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.display-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+  background: rgba(0, 40, 30, 0.25);
+  border: 1px solid rgba(0, 255, 100, 0.15);
+  border-radius: 16px;
+  margin-bottom: 2rem;
+}
+
+.btn-reset {
+  padding: 0.4rem 1rem;
+  font-size: 0.85rem;
+  background: rgba(255, 100, 100, 0.2);
+  color: #ff6b6b;
+  border: 1px solid rgba(255, 100, 100, 0.3);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-reset:hover {
+  background: rgba(255, 100, 100, 0.3);
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.control-group label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #8b949e;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.control-group input[type="checkbox"] {
+  accent-color: #00ff64;
+  cursor: pointer;
+}
+
+.char-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.char-btn {
+  width: 2.2rem;
+  height: 2.2rem;
+  padding: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  background: rgba(48, 54, 61, 0.6);
+  color: #8b949e;
+  border: 1px solid rgba(110, 118, 129, 0.3);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.char-btn:hover {
+  background: rgba(48, 54, 61, 1);
+  color: #e6edf3;
+  border-color: rgba(0, 255, 100, 0.4);
+}
+
+.char-btn.active {
+  background: rgba(0, 255, 100, 0.2);
+  color: #00ff64;
+  border-color: #00ff64;
+}
+
+.toggle-group {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.toggle-btn {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  background: rgba(48, 54, 61, 0.6);
+  color: #8b949e;
+  border: 1px solid rgba(110, 118, 129, 0.3);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.toggle-btn:hover {
+  background: rgba(48, 54, 61, 1);
+  color: #e6edf3;
+}
+
+.toggle-btn.active {
+  background: rgba(0, 255, 100, 0.15);
+  color: #00ff64;
+  border-color: #00ff64;
+}
+
+.hint {
+  font-size: 0.8rem;
+  color: #6e7681;
+  margin: 0;
+}
+
+.code-output {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.code-block {
+  flex: 1;
+  min-width: 140px;
+  padding: 1rem;
+  background: rgba(22, 27, 34, 0.8);
+  border: 1px solid rgba(48, 54, 61, 0.8);
+  border-radius: 10px;
+}
+
+.code-label {
+  display: block;
+  font-size: 0.75rem;
+  color: #8b949e;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.code-value {
+  font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #00ff64;
+}
+
+.code-value.binary {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.bit-labels {
+  display: flex;
+  gap: 0.15rem;
+  font-size: 0.7rem;
+  color: #6e7681;
+}
+
+.bit-label {
+  flex: 1;
+  text-align: center;
+}
+
+.code-value.hex {
+  color: #58a6ff;
+}
+
+.segment-table {
+  padding: 1.25rem;
+  background: rgba(22, 27, 34, 0.6);
+  border: 1px solid rgba(48, 54, 61, 0.6);
+  border-radius: 10px;
+}
+
+.segment-table h3 {
+  font-size: 0.95rem;
+  color: #8b949e;
+  margin: 0 0 1rem 0;
+  font-weight: 500;
+}
+
+.segment-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.segment-table th,
+.segment-table td {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(48, 54, 61, 0.5);
+}
+
+.segment-table th {
+  color: #8b949e;
+  font-weight: 500;
+}
+
+.segment-table td strong {
+  color: #00ff64;
+}
+
+.footer {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(48, 54, 61, 0.5);
+  text-align: center;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #6e7681;
+}

@@ -1,0 +1,37 @@
+.seven-segment {
+  width: 100px;
+  height: 140px;
+  filter: drop-shadow(0 0 4px rgba(0, 255, 100, 0.3));
+}
+
+.segment {
+  fill: none;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: all 0.15s ease;
+  cursor: pointer;
+}
+
+.segment.on {
+  stroke: #00ff64;
+  filter: drop-shadow(0 0 6px rgba(0, 255, 100, 0.8));
+}
+
+.segment.off {
+  stroke: rgba(0, 80, 40, 0.35);
+}
+
+.segment:hover {
+  stroke-width: 5;
+}
+
+.segment-dp.on {
+  fill: #00ff64;
+  stroke: #00ff64;
+}
+
+.segment-dp.off {
+  fill: rgba(0, 80, 40, 0.2);
+  stroke: rgba(0, 80, 40, 0.35);
+}

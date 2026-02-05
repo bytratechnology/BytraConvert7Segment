@@ -1,6 +1,6 @@
 .app {
   min-height: 100vh;
-  padding: 2rem;
+  padding: 2rem 2.5rem;
   background: linear-gradient(135deg, #0a0e14 0%, #131920 50%, #0d1117 100%);
   color: #e6edf3;
 }
@@ -22,13 +22,46 @@
 
 .subtitle {
   color: #8b949e;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   margin-top: 0.5rem;
 }
 
 .main {
-  max-width: 560px;
+  max-width: 960px;
   margin: 0 auto;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.tab-btn {
+  padding: 0.45rem 1rem;
+  font-size: 0.85rem;
+  border-radius: 999px;
+  border: 1px solid rgba(110, 118, 129, 0.4);
+  background: rgba(22, 27, 34, 0.8);
+  color: #8b949e;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tab-btn:hover {
+  background: rgba(48, 54, 61, 0.9);
+  color: #e6edf3;
+}
+
+.tab-btn.active {
+  background: rgba(0, 255, 100, 0.18);
+  border-color: #00ff64;
+  color: #00ff64;
+}
+
+.tab-content {
+  margin-top: 1.5rem;
 }
 
 .display-section {
@@ -240,6 +273,232 @@
 .segment-table td strong {
   color: #00ff64;
 }
+
+/* Encoding tab */
+.encoding-output {
+  margin-bottom: 1.5rem;
+}
+
+.encoding-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.btn-copy {
+  padding: 0.3rem 0.8rem;
+  font-size: 0.8rem;
+  background: rgba(0, 255, 100, 0.12);
+  color: #00ff64;
+  border: 1px solid rgba(0, 255, 100, 0.35);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-copy:hover {
+  background: rgba(0, 255, 100, 0.2);
+}
+
+.code-preview {
+  margin: 0;
+  padding: 0.75rem 1rem;
+  background: rgba(10, 14, 20, 0.85);
+  border-radius: 10px;
+  border: 1px solid rgba(48, 54, 61, 0.8);
+  font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+  font-size: 0.9rem;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.encoding-values {
+  margin-top: 1.5rem;
+}
+
+.encoding-values h3 {
+  font-size: 0.95rem;
+  color: #8b949e;
+  margin: 0 0 0.75rem 0;
+}
+
+.value-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+  gap: 0.5rem;
+}
+
+.value-item {
+  padding: 0.45rem 0.6rem;
+  background: rgba(22, 27, 34, 0.9);
+  border-radius: 8px;
+  border: 1px solid rgba(48, 54, 61, 0.8);
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  font-size: 0.8rem;
+}
+
+.value-char {
+  font-weight: 600;
+  color: #e6edf3;
+}
+
+.value-hex {
+  color: #58a6ff;
+}
+
+.value-dec {
+  color: #8b949e;
+}
+
+.input-field {
+  padding: 0.5rem 0.6rem;
+  border-radius: 8px;
+  border: 1px solid rgba(48, 54, 61, 0.8);
+  background: rgba(13, 17, 23, 0.9);
+  color: #e6edf3;
+  font-size: 0.9rem;
+}
+
+.input-field:focus {
+  outline: 1px solid #00ff64;
+  border-color: #00ff64;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.base-select {
+  padding: 0.4rem 0.6rem;
+  border-radius: 8px;
+  border: 1px solid rgba(48, 54, 61, 0.8);
+  background: rgba(13, 17, 23, 0.9);
+  color: #e6edf3;
+  font-size: 0.9rem;
+}
+
+.base-select:focus {
+  outline: 1px solid #00ff64;
+  border-color: #00ff64;
+}
+
+/* Base convert tab */
+.base-tab {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.4fr);
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.base-controls {
+  margin-bottom: 0;
+}
+
+.base-error {
+  margin: 0.25rem 0 0;
+  font-size: 0.8rem;
+  color: #ff6b6b;
+}
+
+.base-results {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.base-mono {
+  font-size: 1rem;
+  word-break: break-all;
+}
+
+/* Embedded calc tab */
+.embedded-tab {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+.section-card {
+  padding: 1.25rem 1.5rem;
+  background: rgba(13, 17, 23, 0.9);
+  border-radius: 14px;
+  border: 1px solid rgba(48, 54, 61, 0.9);
+}
+
+.section-card h3 {
+  margin: 0 0 0.75rem 0;
+  font-size: 0.95rem;
+  color: #e6edf3;
+}
+
+.embedded-results {
+  margin-top: 0.75rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.75rem;
+}
+
+.embedded-adc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem 1rem;
+}
+
+.embedded-small-block {
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.6rem;
+}
+
+/* Bitmask tab */
+.bitmask-tab {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.4fr);
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.bitmask-controls {
+  margin-bottom: 0;
+}
+
+.bitmask-results {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.bitmask-buttons {
+  display: flex;
+  gap: 0.4rem;
+}
+
+/* Binary ops tab */
+.binary-tab {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.3fr);
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.binary-controls {
+  margin-bottom: 0;
+}
+
+.binary-results {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.75rem;
+}
+
+.binary-error {
+  margin: 0.25rem 0 0;
+  font-size: 0.8rem;
+  color: #ff6b6b;
+}
+
 
 .footer {
   margin-top: 2.5rem;
